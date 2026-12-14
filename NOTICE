@@ -1,0 +1,13 @@
+Video 1
+Copyright (C) 2026 Robert (DocBobert6)
+Licensed under GPL-3.0; see LICENSE.
+
+Bundled components:
+- AndroidX Media3 1.11.1 (Apache-2.0)
+- Jellyfin media3-ffmpeg-decoder 1.9.0+1, FFmpeg (GPL-3.0)
+- VT323 font by Peter Hull, SIL Open Font License 1.1 (OFL-VT323.txt)
+- CRT shader: original GLSL written for Video 1. Techniques are the
+  standard published ones (analytic slot mask, Gaussian beam
+  reconstruction, chroma lowpass, mip brightpass bloom); parameter
+  starting points informed by public CRT shader research. No GPL
+  shader code (Royale, Guest-Advanced, Geom, Easymode) was copied.
